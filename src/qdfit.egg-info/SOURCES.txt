@@ -1,0 +1,17 @@
+pyproject.toml
+src/qdfit/__init__.py
+src/qdfit/cli.py
+src/qdfit/distributions.py
+src/qdfit/pipeline.py
+src/qdfit/regimes.py
+src/qdfit/returns.py
+src/qdfit.egg-info/PKG-INFO
+src/qdfit.egg-info/SOURCES.txt
+src/qdfit.egg-info/dependency_links.txt
+src/qdfit.egg-info/entry_points.txt
+src/qdfit.egg-info/requires.txt
+src/qdfit.egg-info/top_level.txt
+tests/test_distributions.py
+tests/test_pipeline.py
+tests/test_regimes.py
+tests/test_returns.py

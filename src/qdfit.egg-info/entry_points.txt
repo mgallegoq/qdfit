@@ -1,0 +1,2 @@
+[console_scripts]
+qdfit = qdfit.cli:app
